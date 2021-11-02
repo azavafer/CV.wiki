@@ -78,7 +78,7 @@ Languages:
 Spanish (native)
 English TOEFL Test IBT 101/120 (2011)
 
-# 4.	Publications and Citations:
+# 4.	PUBLICATIONS AND CITATIONS:
 
 Due to the length of my last name, I have published my papers as Alonso Zavafer. I have published or accepted 19 peer-reviewed journal articles since 2015. My h-index based on **Google Scholar is 8**.  Citations: 223 based on Google Scholar (2/11/2021). 
 
@@ -189,7 +189,7 @@ Amounts are listed in the currently used when granted.
 * At Pepperdine University “Development of open instrumentation for plant phenomic research” September 2020
 * At University of Technology Sydney “Photodamage and photoprotection of Photosystem II” June 2016
 
-# 7.	Additional skills 
+# 7.	ADDITIONAL SKILLS 
 
 ## 7.1	Skills and Abilities
 
@@ -209,7 +209,7 @@ Amounts are listed in the currently used when granted.
 * Spectroradiometry 
 * Software proficiency: Microsoft - Office, Bruker - OPUS, NIH - ImageJ, Origin - Lab Origin, IBM – SPSS, Agilent – WinCary, Ocean Optics – Ocean view, Image line – FL Studio, Arduino IDE, Inkspace.org – Inskape project, GIMP.org – GNU Image Manipulator Program.
 
-## 7.2 Extracurricular activities: 
+## 7.2 EXTRACURRICULAR ACTIVITIES: 
 * Founding member of the Latin American Student Association (LASA) at the Australian National University where I took the role of Treasurer and later Social Officer (2012).
 * Founding members of the Laurus Wing Residents Committee, Ursula Hall at the Australian National University where I took the role of Secretary (2012).  
 * Play piano, shakuhachi and digital music
