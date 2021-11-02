@@ -80,7 +80,7 @@ English TOEFL Test IBT 101/120 (2011)
 
 # 4.	Publications and Citations:
 
-Due to the length of my last name, I have published my papers as Alonso Zavafer. I have published or accepted 19 peer-reviewed journal articles since 2015. My h-index based on **Google Scholar is 7**.  Citations: 212 based on Google Scholar (20/08/2021). 
+Due to the length of my last name, I have published my papers as Alonso Zavafer. I have published or accepted 19 peer-reviewed journal articles since 2015. My h-index based on **Google Scholar is 8**.  Citations: 223 based on Google Scholar (2/11/2021). 
 
 **Table 1:** Metrics of Authorship:
 |Type| Count | %|
@@ -113,20 +113,20 @@ Status column refers if an article has been accepted (A) or Published (P). IF re
 |3| Bryant C,  Fuenzalida T, **Zavafer A**, Nguyen, HT, Brothers, N, Harris, RJ, Beckett, HA, Holmlund, HI, Binks, O, Ball MC. “Foliar water uptake via cork warts in mangroves of the Sonneratia genus” Plant Cell & Environment. (2021). In Press.| 0| A| 7.2| 11.1| Q1| PS| 
 |4| Saucedo-García M, González-Córdova C, Ponce-Pineda G, Cano Ramírez D, Romero-Colín FM, Arroyo-Pérez EE, King-Díaz, B, **Zavafer A**, Gavilanes-Ruíz M. “Effects of MPK3 and MPK6 kinases on the chloroplast architecture and function induced by cold acclimation in Arabidopsis”. Photosynthesis Research. (2021) In Press.| 1| A| 3.6| 5.1| Q1| PS| 77.2|
 |5| **Zavafer Aˣ** “A theoretical framework of the hybrid mechanism of Photosystem II photodamage”. Photosynthesis Research. (2021) In Press.| 1| A| 3.6| 5.1| Q1| PS| 77.2|
-|6| **Zavafer Aˣ**, Mancilla C. Concepts of photochemical damage of Photosystem II and the role of excessive excitation. Journal of Photochemistry and Photobiology C: Reviews. In Press. (2021)| 1| P| 12.9| 19| Q1| CP| 89.8|
+|6| **Zavafer Aˣ**, Mancilla C. Concepts of photochemical damage of Photosystem II and the role of excessive excitation. Journal of Photochemistry and Photobiology C: Reviews. In Press. (2021)| 2| P| 12.9| 19| Q1| CP| 89.8|
 |7| **Zavafer A**, Bates H, Labeeuw L, Kofler JR, Ralph PJ. Normalized chlorophyll fluorescence imaging a method to determine irradiance and photosynthetically active radiation in phytoplankton cultures. Algal Research. 56, 102309. (2021)| 0| P| 4.4| 6.7| Q1| BA| 71.4|
 |8| **Zavafer Aˣ**, Campbell DA. Fred Chow: the contributions of a quiet giant of photoinhibition and photoprotection. Functional Plant Biology. (2021) In Press.| 2| A| 3.1| 4.6| Q2| PS| 70.4|
-|9| Bates H, **Zavafer Aˣ**, Szabó M, Ralph PJ.  The Phenobottle, an open-source photobioreactor platform for environmental simulation. Algal Research. 52, 102105. (2020)| 2| P| 4.4| 6.7| Q1| BA| 71.4|
+|9| Bates H, **Zavafer Aˣ**, Szabó M, Ralph PJ.  The Phenobottle, an open-source photobioreactor platform for environmental simulation. Algal Research. 52, 102105. (2020)| 3| P| 4.4| 6.7| Q1| BA| 71.4|
 |10| **Zavafer A**, González-Solís A, Palacios-Bahena S, Saucedo-García M, Tapia de Aquino C, Vázquez-Santana S, King-Díaz B & Gavilanes-Ruiz M. Organized disassembly of photosynthesis during Programmed Cell Death mediated by long chain bases. Scientific reports, 10 (1), 1-14, (2020). | 7| P| 4.4| 7.2| Q1| MS| 77.4
-|11| Iermak I, Szabo M,** Zavafer Aˣ**.  Analysis of OJIP transients during photoinactivation of Photosystem II indicate the presence of multiple photosensitizers in vivo and in vitro. Photosynthetica, 58 (2), 497-506, (2020).| 7| P| 3.2| 3.8| Q2| PS| 71.3|
+|11| Iermak I, Szabo M,** Zavafer Aˣ**.  Analysis of OJIP transients during photoinactivation of Photosystem II indicate the presence of multiple photosensitizers in vivo and in vitro. Photosynthetica, 58 (2), 497-506, (2020).| 8| P| 3.2| 3.8| Q2| PS| 71.3|
 |12| **Zavafer Aˣ**, Labeeuwb L, Mancilla C.  Global trends of usage of chlorophyll fluorescence and projections for the next decade. Plant Phenomics. 2020; 6293145. (2020)| 3| P| N| N| na| PS| na|
-|13| Bates H*, **Zavafer A*** ˣ, Szabo M, Ralph PJ. A guide to Open-JIP, a low-cost open-source chlorophyll fluorometer. Photosynthesis Research. 142 (3), 361-368. (2019)| 8| P| 3.6| 5.1| Q1| PS| 77.2|
+|13| Bates H*, **Zavafer A*** ˣ, Szabo M, Ralph PJ. A guide to Open-JIP, a low-cost open-source chlorophyll fluorometer. Photosynthesis Research. 142 (3), 361-368. (2019)| 10| P| 3.6| 5.1| Q1| PS| 77.2|
 |14| **Zavafer A*ˣ**, Iermak I*, Cheah MC, Chow WS. Two quenchers formed during photodamage of Phostosystem II and the role of one quencher in preemptive photoprotection. Scientific reports. 9 (1), 1-9, (2019).| 11| P| 4.4| 7.2| Q1| MS| 77.4|
 |15| Osmond B, Chow WS, Wyber R, **Zavafer A**, Keller B, Pogson BJ, Robinson SA. Relative functional and optical absorption cross-sections of PSII and other photosynthetic parameters monitored in situ, at a distance with a time resolution of a few seconds, using a prototype light induced fluorescence transient (LIFT) device. Functional Plant Biology. 44 (10), 985-1006. (2017).| 32| P| 3.1| 4.6| Q2| PS| 71.4|
 |16| Szabo M, Larkum AW, Suggett D, Vass I, Sass L, Osmond BC, **Zavafer A**, Ralph P, Chow WS.  Non-intrusive P700 redox kinetics probe to determine the functionality of both photosystem II and photosystem I in whole coral tissues. Frontiers of Marine Sciences, 4, 269, (2017).| 10| P| 4.9| 4.4| Q1| MF| 95.0|
-|17| **Zavafer A**, Koinuma W, Chow WS, Cheah MH, Mino H. Mechanism of photodamage of the Oxygen Evolving Mn Cluster of Photosystem II by excessive light energy. Scientific reports. 7 (1), 1-8, (2017).| 30| P| 4.4| 7.2| Q1| MS| 77.4|
-|18| **Zavafer A**, Cheah MH, Hillier W, Chow WS, Takahashi S. Photodamage to the oxygen evolving complex of photosystem II by visible light. Scientific reports; 5, 16363. (2015).| 65| P| 4.4| 7.2| Q1| MS| 77.4|
-|19| **Zavafer A**, Chow WS, Cheah MH. The action spectrum of Photosystem II photoinactivation in visible light. Journal of Photochemistry and Photobiology B: Biology. 152: 247-60. (2015).| 32| P| 6.3| 8.1| Q1| BP| 84.5|
+|17| **Zavafer A**, Koinuma W, Chow WS, Cheah MH, Mino H. Mechanism of photodamage of the Oxygen Evolving Mn Cluster of Photosystem II by excessive light energy. Scientific reports. 7 (1), 1-8, (2017).| 31| P| 4.4| 7.2| Q1| MS| 77.4|
+|18| **Zavafer A**, Cheah MH, Hillier W, Chow WS, Takahashi S. Photodamage to the oxygen evolving complex of photosystem II by visible light. Scientific reports; 5, 16363. (2015).| 69| P| 4.4| 7.2| Q1| MS| 77.4|
+|19| **Zavafer A**, Chow WS, Cheah MH. The action spectrum of Photosystem II photoinactivation in visible light. Journal of Photochemistry and Photobiology B: Biology. 152: 247-60. (2015).| 33| P| 6.3| 8.1| Q1| BP| 84.5|
 
 > This was adjusted as Google scholar split this article into two 
 PS: Plant Sciences, MS: Multidisciplinary Sciences, 
