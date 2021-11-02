@@ -209,7 +209,7 @@ Amounts are listed in the currently used when granted.
 * Spectroradiometry 
 * Software proficiency: Microsoft - Office, Bruker - OPUS, NIH - ImageJ, Origin - Lab Origin, IBM – SPSS, Agilent – WinCary, Ocean Optics – Ocean view, Image line – FL Studio, Arduino IDE, Inkspace.org – Inskape project, GIMP.org – GNU Image Manipulator Program.
 
-## 7.2 EXTRACURRICULAR ACTIVITIES: 
+# 8. EXTRACURRICULAR ACTIVITIES: 
 * Founding member of the Latin American Student Association (LASA) at the Australian National University where I took the role of Treasurer and later Social Officer (2012).
 * Founding members of the Laurus Wing Residents Committee, Ursula Hall at the Australian National University where I took the role of Secretary (2012).  
 * Play piano, shakuhachi and digital music
